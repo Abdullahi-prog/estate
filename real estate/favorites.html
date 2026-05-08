@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrimeEstate | Favorites</title>
+  <link rel="stylesheet" href="assets/css/favorites.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">PrimeEstate</div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="properties.html">Properties</a></li>
+      <li><a href="favorites.html" class="active">Favorites</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="favorites-hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h1>Your Favorite Properties</h1>
+        <p>Save the homes you love for easy access</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAVORITES GRID -->
+  <section class="favorites-grid reveal" id="favoritesGrid">
+    <p class="empty-msg" id="emptyMsg">You have no favorite properties yet.</p>
+    <!-- Favorite cards will be dynamically added here -->
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 PrimeEstate. All Rights Reserved.</p>
+  </footer>
+
+  <script src="assets/js/favorites.js"></script>
+</body>
+</html>

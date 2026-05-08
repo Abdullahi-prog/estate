@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrimeEstate | Properties</title>
+  <link rel="stylesheet" href="assets/css/properties.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">PrimeEstate</div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="properties.html">Properties</a></li>
+      <li><a href="favorites.html">Favorites</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-properties">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h1>Explore Our Properties</h1>
+        <p>Find the luxury home that fits your lifestyle</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER PANEL -->
+  <section class="filter-section">
+    <div class="filters">
+      <select id="typeFilter">
+        <option value="">All Types</option>
+        <option value="Villa">Villa</option>
+        <option value="Mansion">Mansion</option>
+        <option value="Cottage">Cottage</option>
+        <option value="Apartment">Apartment</option>
+      </select>
+      <select id="locationFilter">
+        <option value="">All Locations</option>
+        <option value="Miami, FL">Miami, FL</option>
+        <option value="Los Angeles, CA">Los Angeles, CA</option>
+        <option value="Boston, MA">Boston, MA</option>
+        <option value="Malibu, CA">Malibu, CA</option>
+        <option value="Aspen, CO">Aspen, CO</option>
+        <option value="Lake Tahoe, CA">Lake Tahoe, CA</option>
+      </select>
+      <input type="number" id="minPrice" placeholder="Min Price"> 
+      <input type="number" id="maxPrice" placeholder="Max Price">
+      <button id="applyFilters" class="btn-primary">Apply Filters</button>
+    </div>
+  </section>
+
+  <!-- PROPERTIES GRID -->
+  <section class="properties-grid">
+    <!-- EXISTING CARDS -->
+    <div class="property-card" data-type="Villa" data-location="Miami, FL" data-price="1250000">
+      <div class="card-img-container">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=400&h=300&q=80" alt="Luxury Villa">
+        <div class="overlay"><p>4 Beds • 3 Baths • 3500 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>Luxury Villa</h3>
+        <p>$1,250,000 - Miami, FL</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+    <div class="property-card" data-type="Mansion" data-location="Beverly Hills, CA" data-price="3500000">
+      <div class="card-img-container">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364?auto=format&fit=crop&w=400&h=300&q=80" alt="Luxury Mansion">
+        <div class="overlay"><p>6 Beds • 7 Baths • 8500 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>Luxury Mansion</h3>
+        <p>$3,500,000 - Beverly Hills, CA</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+    <div class="property-card" data-type="Cottage" data-location="Boston, MA" data-price="650000">
+      <div class="card-img-container">
+        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=400&h=300&q=80" alt="Cozy Cottage">
+        <div class="overlay"><p>2 Beds • 1 Bath • 1200 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>Cozy Cottage</h3>
+        <p>$650,000 - Boston, MA</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+    <div class="property-card" data-type="Villa" data-location="Malibu, CA" data-price="2000000">
+      <div class="card-img-container">
+        <img src="assets/image/villa.jpg" alt="Beachfront Villa">
+        <div class="overlay"><p>5 Beds • 5 Baths • 5000 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>Beachfront Villa</h3>
+        <p>$2,000,000 - Malibu, CA</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+    <!-- NEW 5 PROPERTY CARDS -->
+    <div class="property-card" data-type="Apartment" data-location="Aspen, CO" data-price="950000">
+      <div class="card-img-container">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=400&h=300&q=80" alt="Aspen Apartment">
+        <div class="overlay"><p>3 Beds • 2 Baths • 1800 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>Aspen Apartment</h3>
+        <p>$950,000 - Aspen, CO</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+    <div class="property-card" data-type="Villa" data-location="Lake Tahoe, CA" data-price="1750000">
+      <div class="card-img-container">
+        <img src="assets/image/lake tahoe.jpg" alt="Lake Tahoe Villa">
+        <div class="overlay"><p>4 Beds • 4 Baths • 3600 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>Lake Tahoe Villa</h3>
+        <p>$1,750,000 - Lake Tahoe, CA</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+    <div class="property-card" data-type="Mansion" data-location="Miami, FL" data-price="4200000">
+      <div class="card-img-container">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364?auto=format&fit=crop&w=400&h=300&q=80" alt="Miami Mansion">
+        <div class="overlay"><p>7 Beds • 8 Baths • 9500 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>Miami Mansion</h3>
+        <p>$4,200,000 - Miami, FL</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+    <div class="property-card" data-type="Cottage" data-location="Boston, MA" data-price="780000">
+      <div class="card-img-container">
+        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=400&h=300&q=80" alt="Boston Cottage">
+        <div class="overlay"><p>3 Beds • 2 Baths • 1500 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>Boston Cottage</h3>
+        <p>$780,000 - Boston, MA</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+    <div class="property-card" data-type="Apartment" data-location="Los Angeles, CA" data-price="1250000">
+      <div class="card-img-container">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=400&h=300&q=80" alt="LA Apartment">
+        <div class="overlay"><p>2 Beds • 2 Baths • 1300 sqft</p></div>
+        <span class="favorite">&#9825;</span>
+      </div>
+      <div class="card-info">
+        <h3>LA Apartment</h3>
+        <p>$1,250,000 - Los Angeles, CA</p>
+        <button class="view-details btn-primary">Quick View</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- QUICK VIEW MODAL -->
+  <div class="modal" id="quickViewModal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <img src="" alt="Property Image" id="modal-img">
+      <h3 id="modal-title"></h3>
+      <p id="modal-price-location"></p>
+      <p id="modal-details"></p>
+      <button class="btn-primary">Contact Agent</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 PrimeEstate. All Rights Reserved.</p>
+    <div class="socials">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/properties.js"></script>
+</body>
+</html>
